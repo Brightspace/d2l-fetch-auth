@@ -2,6 +2,7 @@
   "version": "1.9.1",
   "description": "Provides a middleware function for wrapping a window.Request object with d2l authentication for use with d2l-fetch",
   "type": "module",
+  "repository": "https://github.com/Brightspace/d2l-fetch-auth.git",
   "keywords": [
     "fetch",
     "middleware",
